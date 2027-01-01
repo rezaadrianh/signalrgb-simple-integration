@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pilih PC Windows",
+        "description": "Hubungkan PC dengan HASS.Agent .NET10, lalu pilih perangkatnya di sini.",
+        "data": {
+          "device_id": "PC Windows"
+        }
+      },
+      "commands": {
+        "title": "Hubungkan perintah Nyala dan Mati",
+        "description": "Pilih dua tombol perintah kustom HASS.Agent untuk {pc}. Nyala melanjutkan canvas SignalRGB. Mati menjedanya.",
+        "data": {
+          "on_button": "Perintah Nyala",
+          "off_button": "Perintah Mati"
+        }
+      }
+    },
+    "error": {
+      "same_command": "Gunakan perintah yang berbeda untuk Nyala dan Mati.",
+      "command_removed": "Salah satu perintah dinonaktifkan atau dihapus. Pilih perintah lain."
+    },
+    "abort": {
+      "already_configured": "PC ini sudah dikonfigurasi.",
+      "agent_not_configured": "Siapkan HASS.Agent .NET10 Integration dan hubungkan PC Windows terlebih dahulu.",
+      "no_agent_devices": "PC HASS.Agent belum ditemukan. Pastikan aplikasi Windows berjalan dan terhubung.",
+      "device_removed": "Perangkat HASS.Agent yang dipilih sudah dihapus. Hubungkan kembali sebelum menyiapkan SignalRGB.",
+      "missing_commands": "PC ini memerlukan dua tombol perintah kustom HASS.Agent .NET10 yang aktif. Tambahkan perintah Nyala dan Mati di Windows, lalu coba lagi.",
+      "reconfigure_successful": "Perintah SignalRGB sudah diperbarui."
+    }
+  },
+  "entity": {
+    "button": {
+      "on": {"name": "RGB PC Nyala"},
+      "off": {"name": "RGB PC Mati"}
+    }
+  },
+  "exceptions": {
+    "invalid_device": {"message": "Pilih perangkat aktif dari SignalRGB Simple Integration."},
+    "source_missing": {"message": "Perintah HASS.Agent hilang atau dinonaktifkan. Buka konfigurasi ulang SignalRGB Simple Integration untuk memilih perintah."},
+    "source_unavailable": {"message": "Perintah HASS.Agent tidak tersedia. Pastikan PC menyala dan aplikasi tray HASS.Agent terhubung."}
+  }
+}

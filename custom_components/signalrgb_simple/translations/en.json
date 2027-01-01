@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select a Windows PC",
+        "description": "Connect the PC with HASS.Agent .NET10, then select it here.",
+        "data": {
+          "device_id": "Windows PC"
+        }
+      },
+      "commands": {
+        "title": "Connect the On and Off commands",
+        "description": "Select the two HASS.Agent custom command buttons for {pc}. On should play the SignalRGB canvas. Off should pause it.",
+        "data": {
+          "on_button": "On command",
+          "off_button": "Off command"
+        }
+      }
+    },
+    "error": {
+      "same_command": "Choose a different command for On and Off.",
+      "command_removed": "One of these commands was disabled or removed. Select another command."
+    },
+    "abort": {
+      "already_configured": "This PC is already configured.",
+      "agent_not_configured": "Set up HASS.Agent .NET10 Integration and connect your Windows PC first.",
+      "no_agent_devices": "No HASS.Agent PC was found. Check that the Windows client is running and connected.",
+      "device_removed": "The selected HASS.Agent PC was removed. Reconnect it before setting up SignalRGB.",
+      "missing_commands": "This PC needs two enabled HASS.Agent .NET10 custom command buttons. Add the On and Off commands on Windows, then try again.",
+      "reconfigure_successful": "The SignalRGB commands were updated."
+    }
+  },
+  "entity": {
+    "button": {
+      "on": {"name": "PC RGB On"},
+      "off": {"name": "PC RGB Off"}
+    }
+  },
+  "exceptions": {
+    "invalid_device": {"message": "Select a loaded device from SignalRGB Simple Integration."},
+    "source_missing": {"message": "The HASS.Agent command is missing or disabled. Reconfigure SignalRGB Simple Integration to select a command."},
+    "source_unavailable": {"message": "The HASS.Agent command is unavailable. Check that the PC is awake and the HASS.Agent tray app is connected."}
+  }
+}

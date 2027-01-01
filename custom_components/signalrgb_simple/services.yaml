@@ -1,0 +1,25 @@
+turn_on:
+  name: Turn on PC RGB
+  description: Resume the selected PC's SignalRGB canvas.
+  fields:
+    device_id:
+      name: SignalRGB PC
+      description: The device created by SignalRGB Simple Integration for this PC.
+      required: true
+      selector:
+        device:
+          filter:
+            - integration: signalrgb_simple
+
+turn_off:
+  name: Turn off PC RGB
+  description: Pause the selected PC's SignalRGB canvas and turn its lighting dark.
+  fields:
+    device_id:
+      name: SignalRGB PC
+      description: The device created by SignalRGB Simple Integration for this PC.
+      required: true
+      selector:
+        device:
+          filter:
+            - integration: signalrgb_simple
